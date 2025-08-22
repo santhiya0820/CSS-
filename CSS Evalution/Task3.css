@@ -1,22 +1,18 @@
 body {
     margin: 0;
     height: 100vh;
-    /* full screen height */
     display: flex;
     justify-content: center;
     align-items: center;
     font-family: Arial, sans-serif;
     color: white;
     font-size: 24px;
-
-    /* Linear Gradient Background */
-    background: linear-gradient(135deg, #ff7eb3, #ff758c, #ff6a00);
-    /* 135deg = diagonal; you can use 90deg, 180deg, etc. */
-    background-size: 400% 400%;
+     background: linear-gradient(135deg, #ff7eb3, #ff758c, #ff6a00);
+     background-size: 400% 400%;
     animation: gradientMove 10s ease infinite;
 }
 
-/* Optional animated gradient */
+
 @keyframes gradientMove {
     0% {
         background-position: 0% 50%;

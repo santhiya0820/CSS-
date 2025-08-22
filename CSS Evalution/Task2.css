@@ -35,7 +35,6 @@ main {
     font-size: 1.2rem;
 }
 
-/* Responsive behavior */
 @media (max-width: 900px) {
     main {
         grid-template-columns: repeat(2, 1fr);
